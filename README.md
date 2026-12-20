@@ -11,11 +11,10 @@ A data analytics project assessing the impact of the COVID-19 pandemic on Singap
 To evaluate the impact of the COVID-19 pandemic on Singapore’s air, land, and sea transport sectors by comparing pre-pandemic trends (up to 2018) with pandemic performance (2019–2021).
 
 ## Work Process
-Sourced 5 datasets from the Singapore Department of Statistics and Statista covering air, land, and sea transportation.
-<br>
-Used Python (Pandas and NumPy) to clean and prepare the data by handling missing and duplicate values, correcting typos, removing irrelevant fields, sorting, and concatenating the datasets.
-<br>
-Used DAX in Microsoft Power Bi to segment the data into pre-pandemic (2013–2018) and pandemic (2019–2021) periods, calculating key descriptive statistics including minimum, maximum, average, and total values.
+1. Sourced 5 datasets from the Singapore Department of Statistics and Statista covering air, land, and sea transportation.
+2. Used Python (Pandas and NumPy) to clean and prepare the data by handling missing and duplicate values, correcting typos, removing irrelevant fields, sorting, and concatenating the datasets.
+3. Used DAX in Microsoft Power Bi to segment the data into pre-pandemic (2013–2018) and pandemic (2019–2021) periods, calculating key descriptive statistics including minimum, maximum, average, and total values.
+4. Created charts and graphs in Microsoft Power Bi to analyze the data
 
 ## Key Findings
 - Air: Had an increasing trend of passengers arriving in Singapore while the passengers transiting Singapore experienced a decreasing trend of 43.2%. However, during the COVID-19, it had an 83.9% dropped in passengers arriving and a further decline of 81% of passengers in transit.
